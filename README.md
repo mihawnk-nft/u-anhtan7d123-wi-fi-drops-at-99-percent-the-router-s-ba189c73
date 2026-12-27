@@ -9,7 +9,8 @@ Router's Funniest One-Line Excuse"**: a small program that writes one
 line of at most 180 characters — the router's excuse at the exact
 moment a download hits 99% and the connection dies — to
 `/output/entry.txt`, where a house judge compares entries two at a
-time.
+time. Bounty page:
+https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73
 
 ## The line
 
